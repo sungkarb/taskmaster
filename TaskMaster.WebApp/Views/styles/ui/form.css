@@ -1,0 +1,86 @@
+:root {
+    --form-width: 532px;
+    --form-input-font-size: 16px;
+    --form-input-height: 48px;
+}
+
+/* Code for general form elements */
+.form-div > * {
+    margin-bottom: 32px;
+}
+
+.form-input {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: var(--form-width);
+}
+
+.form-input label {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.input-box {
+    position: relative;
+    height: var(--form-input-height);
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    background-color: var(--main-grey);
+}
+
+textarea.input-box {
+    height: 224px;
+    resize: none;
+}
+
+.project-selector-icon {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+#form-task-project-selector {
+    width: 100%;
+}
+
+/*** New styling for two inputs on the same row ***/
+.form-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.form-row-input {
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+}
+
+.form-row-input label {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.full-width {
+    width: 100%;
+}
+
+/*** Styling for form success and failure messages ***/
+.form-message {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    height: var(--form-input-height);
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.success-message {
+    background-color: #dff1d8;
+    color: #558955;
+}

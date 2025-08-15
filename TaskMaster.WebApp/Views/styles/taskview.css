@@ -1,0 +1,106 @@
+:root {
+    --task-complete-btn-size: 28px;
+}
+
+/*** Header of main ***/
+#main-header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: end;
+    padding: 0 10px;
+}
+
+#new-task-btn {
+    height: 40px;
+    padding: 8px 16px;
+    border: 2px solid var(--main-grey);
+    border-radius: 8px;
+    background-color: var(--main-grey);
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/*** Task-project selection of main ***/
+#task-project-select-section {
+    position: relative;
+    margin-top: 48px;
+    padding: 0 10px 24px;
+    border-bottom: 2px solid var(--main-grey);
+}
+
+#task-project-btns button{
+    margin-right: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    background-color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.smooth-slider {
+    position: absolute;
+    bottom: 0;
+    display: inline-block;
+    width: 84px;
+    height: 4px;
+    background-color: black;
+}
+
+/* Task view section */
+#view-glider {
+    position: relative;
+    margin: 24px 0;
+    padding: 0 10px;
+}
+
+.task-list {
+    display: block;
+}
+
+.task-list h3{
+    margin: 10px 0 24px;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 24px 0;
+    cursor: pointer;
+}
+
+.task-item p {
+    line-height: 28px;
+}
+
+.task-project {
+    color: #61758A;
+}
+
+.task-subtitle {
+    color: #61758A;
+}
+
+.task-complete-btn {
+    position: relative;
+    display: block;
+    width: var(--task-complete-btn-size);
+    height: var(--task-complete-btn-size);
+    border: 3px solid #DBE0E5;
+    border-radius: 5px;
+    background-color: #fff;
+    cursor: pointer;
+    transition: opacity 0.5s;
+}
+
+.task-complete-btn i {
+    font-size: calc((var(--task-complete-btn-size)) * 2/3);
+}
+
+.task-complete-btn:hover {
+    opacity: 0.5;
+}

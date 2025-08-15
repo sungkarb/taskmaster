@@ -1,0 +1,79 @@
+:root {
+    --user-profile-height: 104px;
+    --user-profile-img-height: 64px;
+    --user-profile-update-btn-height: 56px;
+}
+
+/* Styling for viewable user profile section of the page */
+.user-profile-wrapper {
+    position: relative;
+    margin-bottom: 48px;
+    padding: 16px 16px;
+}
+
+.user-profile {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.user-profile-info {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.user-profile-img {
+    width: var(--user-profile-img-height);
+    height: var(--user-profile-img-height);
+    border-radius: calc(var(--user-profile-img-height) * 1/2);
+    margin-right: calc(var(--user-profile-img-height) * 1/2);
+}
+
+.user-profile-update-btn {
+    width: var(--user-profile-update-btn-height);
+    height: var(--user-profile-update-btn-height);
+    border: none;
+    background-color: white;
+    cursor: pointer;
+}
+
+.user-profile-update-btn i {
+    font-size: calc(var(--user-profile-update-btn-height) * 3/4);
+}
+
+/* Code for nonviewable part of the page */
+#user-profile-change-section {
+    position: relative;
+    top: 24px;
+    height: 0;
+    overflow: hidden;
+}
+
+.user-profile-change-section-btns {
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+}
+
+/* Styling for task statistics */
+.task-statics-wrapper {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.task-statistics-card {
+    width: 30%;
+    margin-bottom: 24px;
+    padding: 24px;
+}
+
+.task-statistics-card-number {
+    margin: 10px 0;
+    font-size: 32px;
+    font-weight: 800;
+}

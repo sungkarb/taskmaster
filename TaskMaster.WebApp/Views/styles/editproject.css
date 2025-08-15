@@ -1,0 +1,39 @@
+:root {
+    --task-btn-width: 28px;
+    --task-height: 60px;
+    --add-new-task-btn-height: 36px;
+}
+
+.task {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: calc(var(--task-height) * 5/24);
+}
+
+.task-btn {
+    position: relative;
+    width: var(--task-btn-width);
+    height: var(--task-btn-width);
+    border-radius: calc(var(--task-btn-width) / 8);
+    border: none;
+    margin-right: calc(var(--task-btn-width) * 5/7);
+    cursor: pointer;
+}
+
+.task-btn i {
+    font-size: calc(var(--task-btn-width) * 2/3)
+}
+
+.add-new-task-btn {
+    height: var(--add-new-task-btn-height);
+    border-radius: calc(var(--add-new-task-btn-height) * 7/18);
+    border: none;
+    cursor: pointer;
+}
+
+.button-group {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}

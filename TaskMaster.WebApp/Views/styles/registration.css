@@ -1,0 +1,9 @@
+:root {
+    --register-form-width: 480px;
+}
+
+.register-form {
+    display: block;
+    width: var(--register-form-width);
+    margin: 0 auto;
+}

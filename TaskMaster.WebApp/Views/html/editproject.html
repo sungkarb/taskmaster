@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Scripts-->
+    <script defer type="module" src="../scripts/authnav.js"></script>
+    <script defer type="module" src="../scripts/editproject.js"></script>
+    <!--Custom styling-->
+    <link href="../styles/utilities.css" rel="stylesheet">
+    <link href="../styles/ui/nav.css" rel="stylesheet">
+    <link href="../styles/ui/form.css" rel="stylesheet">
+    <link href="../styles/ui/popup.css" rel="stylesheet">
+    <link href="../styles/editproject.css" rel="stylesheet">
+    <!--Imported styles and fonts-->
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <link href='https://cdn.boxicons.com/fonts/brands/boxicons-brands.min.css' rel='stylesheet'>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Navigation bar -->
+    <nav>
+        <div class="nav-item">
+            <i class='bx  bxs-keyframe-easy-ease'  style='margin-right: 24px; font-size: 32px; color:#000'></i> 
+            <h1>TaskMaster</h1>
+        </div>
+        <div class="nav-item">
+            <a href="./taskview.html" class="nav-link">Tasks</a>
+            <a href="./projectview.html" class="nav-link">Projects</a>
+            <a href="./userprofile.html" class="nav-link">Settings</a>
+        </div>
+        <div class="nav-item">
+            <a id="user-profile-btn" href="./userprofile.html">
+                <img id="nav-user-image" src="">
+            </a>
+            <button id="signout-btn" class="flex-row-center-container dark-red-btn"><i class='bx  bx-arrow-out-right-square-half'  style='margin-right: 6px ;color:white'></i> Sign out</button>
+        </div>
+    </nav>
+    <div class="wrapper">
+        <div class="form-div">
+            <h2 class="page-header">Edit Project</h2>
+            <div class="form-input">
+                <label>Project Name</label>
+                <input id="form-projectname-input" class="input-box" type="text">
+            </div>
+            <div class="form-input">
+                <h3 style="margin-bottom: 16px;">Tasks</h3>
+                <div class="task-list">
+                </div>
+            </div>
+            <div class="form-input">
+                <button class="add-new-task-btn">Add new task</button>
+            </div>
+            <div class="form-input button-group">
+                <div>
+                    <button class="grey-btn">Cancel</button>
+                    <button id="form-deletebtn" class="red-btn">Delete Project</button>
+                </div>
+                <button id="form-savebtn" class="blue-btn">Save Changes</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

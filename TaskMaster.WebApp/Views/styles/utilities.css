@@ -1,0 +1,253 @@
+:root {
+    --main-grey: #f0f2f5;
+    --light-grey: #60758a;
+    --dark-grey: #576f84;
+    --tinted-red: #ffe5e5;
+    --slightly-more-dark-grey: #4a6179;
+    --main-blue: #0d7ff2;
+    --dark-violet: #5046e6;
+    --dark-red: #db2525;
+    --dark-orange: #d87708;
+    --dark-green: #14a24a;
+    --utility-btn-top-padding: 10px;
+    --utility-btn-left-padding: 16px;
+    --utility-btn-font-weight: 500;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+}
+
+/*** Semantic styling ***/
+.page-header {
+    font-size: 32px;
+}
+
+.page-subheader {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.small-text {
+    font-size: 14px;
+}
+
+.central-text {
+    text-align: center;
+}
+
+.wrapper {
+    position: relative;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 24px;
+}
+
+i::before {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* Buttons */
+.blue-btn {
+    padding: var(--utility-btn-top-padding) var(--utility-btn-left-padding);
+    border: none;
+    border-radius: calc(var(--utility-btn-left-padding) / 2);
+    font-weight: var(--utility-btn-font-weight);
+    background-color: var(--main-blue);
+    color: white;
+    cursor: pointer;
+}
+
+.grey-btn {
+    padding: var(--utility-btn-top-padding) var(--utility-btn-left-padding);
+    border: none;
+    border-radius: calc(var(--utility-btn-left-padding) / 2);
+    font-weight: var(--utility-btn-font-weight);
+    background-color: var(--main-grey);
+    color: black;
+    cursor: pointer;
+}
+
+.red-btn {
+    padding: var(--utility-btn-top-padding) var(--utility-btn-left-padding);
+    border: none;
+    border-radius: calc(var(--utility-btn-left-padding) / 2);
+    font-weight: var(--utility-btn-font-weight);
+    background-color: var(--tinted-red);
+    color: red;
+    cursor: pointer;
+}
+
+.dark-red-btn {
+    padding: var(--utility-btn-top-padding) var(--utility-btn-left-padding);
+    border: none;
+    border-radius: calc(var(--utility-btn-left-padding) / 2);
+    font-weight: var(--utility-btn-font-weight);
+    background-color: var(--dark-red);
+    color: white;
+    cursor: pointer;
+}
+
+.white-btn {
+    padding: var(--utility-btn-top-padding) var(--utility-btn-left-padding);
+    border: none;
+    border-radius: calc(var(--utility-btn-left-padding) / 2);
+    font-weight: var(--utility-btn-font-weight);
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+
+.green-btn {
+    padding: var(--utility-btn-top-padding) var(--utility-btn-left-padding);
+    border: none;
+    border-radius: calc(var(--utility-btn-left-padding) / 2);
+    font-weight: var(--utility-btn-font-weight);
+    background-color: #24c45c;
+    color: white;
+    cursor: pointer;
+}
+
+/*** Styling for simple line separator ***/
+.line-separator {
+    display: block;
+    height: 1.5px;
+    background-color: var(--main-grey);
+}
+
+/*** Icon centring ***/
+.central-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/*** Text coloring ***/
+.white-text {
+    color: white;
+}
+
+.light-grey-text {
+    color: var(--light-grey);
+}
+
+.grey-text {
+    color: var(--dark-grey);
+}
+
+.slightly-more-grey-text {
+    color: var(--slightly-more-dark-grey);
+}
+
+.blue-text {
+    color: var(--main-blue);
+}
+
+.black-text {
+    color: black;
+}
+
+.dark-violet-text {
+    color: var(--dark-violet);
+}
+
+.red-text {
+    color: red;
+}
+
+.dark-red-text {
+    color: var(--dark-red);
+}
+
+.dark-orange-text {
+    color: var(--dark-orange);
+}
+
+.dark-green-text {
+    color: var(--dark-green);
+}
+
+.grey-hover-effect {
+    transition: color 0.5s;
+}
+
+.grey-hover-effect:hover {
+    color: #0a58ca;
+}
+
+/*** Border decorations ***/
+.thin-grey-border {
+    border: 1px solid var(--main-grey);
+    border-radius: 8px;
+}
+
+.rounded-border {
+    border-radius: 16px;
+}
+
+.more-rounded-border {
+    border-radius: 24px;
+}
+
+.super-rounded-border {
+    border-radius: 32px;
+}
+
+/*** Nav link decorations ***/
+.link-no-decoration {
+    text-decoration: none;
+}
+
+/*** Image styling ***/
+.full-img-cover {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+/*** Brightness styling ***/
+.very-dim {
+    filter: brightness(40%);
+}
+
+.dim {
+    filter: brightness(60%);
+}
+
+.slight-dim {
+    filter: brightness(80%);
+}
+
+/*** Margin control ***/
+.add-space-bottom {
+    margin-bottom: 24px;
+}
+
+.add-big-space-bottom {
+    margin-bottom: 48px;
+}
+
+/*** Flex containers ***/
+.flex-row-center-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.flex-row-between-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}

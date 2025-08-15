@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Scripts-->
+    <script type="module" defer src="../scripts/authnav.js"></script>
+    <script type="module" defer src="../scripts/userprofile.js"></script>
+    <!--Custom styling-->
+    <link href="../styles/utilities.css" rel="stylesheet">
+    <link href="../styles/ui/nav.css" rel="stylesheet">
+    <link href="../styles/ui/form.css" rel="stylesheet">
+    <link href="../styles/ui/popup.css" rel="stylesheet">
+    <link href="../styles/userprofile.css" rel="stylesheet">
+    <!--Imported styling and fonts-->
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <link href='https://cdn.boxicons.com/fonts/brands/boxicons-brands.min.css' rel='stylesheet'>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Navigation bar -->
+    <nav>
+        <div class="nav-item">
+            <i class='bx  bxs-keyframe-easy-ease'  style='margin-right: 24px; font-size: 32px; color:#000'></i> 
+            <h1>TaskMaster</h1>
+        </div>
+        <div class="nav-item">
+            <a href="./taskview.html" class="nav-link">Tasks</a>
+            <a href="./projectview.html" class="nav-link">Projects</a>
+            <a href="./userprofile.html" class="nav-link">Settings</a>
+        </div>
+        <div class="nav-item">
+            <a id="user-profile-btn" href="./userprofile.html">
+                <img id="nav-user-image" src="">
+            </a>
+            <button id="signout-btn" class="flex-row-center-container dark-red-btn"><i class='bx  bx-arrow-out-right-square-half'  style='margin-right: 6px ;color:white'></i> Sign out</button>
+        </div>
+    </nav>
+    <div class="wrapper">
+        <h2 class="page-header add-space-bottom">Settings</h2>
+        <!--User profile section of the page-->
+        <div class="user-profile-wrapper thin-grey-border">
+            <div style="position: relative;" class="user-profile">
+                <div class="user-profile-info">
+                    <img id="user-profile-img" src="" class="user-profile-img">
+                    <div>
+                        <p id="user-profile-img-msg">Personal Information <br><span class="light-grey-text">Update your name and profile picture</span></p>
+                        <div style="display: none;" id="user-profile-img-btns">
+                            <button id="change-picture-btn" style="margin-right: 20px;" class="blue-btn">Change picture</button>
+                            <input id="input-file" type="file" style="display: none;">
+                            <button id="remove-btn" class="white-btn">Remove</button>
+                        </div>
+                    </div>
+                </div>
+                <button id="user-profile-update-btn" style="position: relative;" class="user-profile-update-btn">
+                    <i class='central-icon bx bx-chevron-right'  style='color: #000'></i> 
+                </button>
+            </div>
+            <div id="user-profile-change-section" class="form-div">
+                <div class="form-row">
+                    <div class="form-row-input">
+                        <label>First Name</label>
+                        <input id="input-firstname" class="input-box">
+                    </div>
+                    <div class="form-row-input">
+                        <label>Last Name</label>
+                        <input id="input-lastname" class="input-box">
+                    </div>
+                </div>
+                <div class="form-input full-width">
+                    <label>Email</label>
+                    <input id="input-email" class="input-box">
+                </div>
+                <div class="form-input full-width">
+                    <label>Bio</label>
+                    <textarea id="input-userbio" class="input-box"></textarea>
+                </div>
+                <div class="user-profile-change-section-btns">
+                    <button style="margin-right: 20px;" class="white-btn thin-grey-border">Cancel</button>
+                    <button id="save-changes-btn" class="blue-btn">Save Changes</button>
+                </div>
+            </div>
+        </div>
+        <h2 class="add-space-bottom">Task Statistics</h2>
+        <div class="task-statics-wrapper">
+            <div class="task-statistics-card thin-grey-border">
+                <p class="page-subheader">Total Tasks</p>
+                <p id="total-tasks" class="task-statistics-card-number dark-violet-text"></p>
+                <p class="light-grey-text">A comprehensive overview of all tasks assigned</p>
+            </div>
+            <div class="task-statistics-card thin-grey-border">
+                <p class="page-subheader">Active Tasks</p>
+                <p id="active-tasks" class="task-statistics-card-number dark-violet-text"></p>
+                <p class="light-grey-text">Tasks that are currently in progress</p>
+            </div>
+            <div class="task-statistics-card thin-grey-border">
+                <p class="page-subheader">Completed</p>
+                <p id="completed-tasks" class="task-statistics-card-number dark-violet-text"></p>
+                <p class="light-grey-text">Tasks that have been successfully completed</p>
+            </div>
+            <div class="task-statistics-card thin-grey-border">
+                <p class="page-subheader">Overdue Tasks</p>
+                <p id="overdue-tasks" class="task-statistics-card-number dark-red-text"></p>
+                <p class="light-grey-text">Tasks that have passed their due date</p>
+            </div>
+            <div class="task-statistics-card thin-grey-border">
+                <p class="page-subheader">Due Today</p>
+                <p id="today-tasks" class="task-statistics-card-number dark-orange-text"></p>
+                <p class="light-grey-text">Tasks that need to be completed today</p>
+            </div>
+            <div class="task-statistics-card thin-grey-border">
+                <p class="page-subheader">Completion Rate</p>
+                <p id="task-completion-percentage" class="task-statistics-card-number dark-green-text"></p>
+                <p class="light-grey-text">The percentage of completed tasks</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

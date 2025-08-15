@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Scripts-->
+    <script type="module" src="../scripts/register.js" defer></script>
+    <!--Custom styling-->
+    <link href="../styles/utilities.css" rel="stylesheet">
+    <link href="../styles/ui/nav.css" rel="stylesheet">
+    <link href="../styles/ui/form.css" rel="stylesheet">
+    <link href="../styles/ui/popup.css" rel="stylesheet">
+    <link href="../styles/registration.css" rel="stylesheet">
+    <!--Imported styling and fonts-->
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <link href='https://cdn.boxicons.com/fonts/brands/boxicons-brands.min.css' rel='stylesheet'>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Navigation bar -->
+    <nav>
+        <div class="nav-item">
+            <i class='bx  bxs-keyframe-easy-ease'  style='margin-right: 24px; font-size: 32px; color:#000'></i> 
+            <h1>TaskMaster</h1>
+        </div>
+        <div class="nav-item">
+            <a href="registration.html" style="margin-right: 14px;" class="link-no-decoration nav-blue-btn">Get Started</a>
+            <a href="login.html" class="link-no-decoration nav-grey-btn">Log In</a>
+        </div>
+    </nav>
+    <div class="wrapper">
+        <form class="form-div register-form">
+            <div class="full-width">
+                <h2 style="text-align: center;" class="add-space-bottom">Get started for free</h2>
+            </div>
+            <div class="form-row">
+                <div class="form-row-input">
+                    <label>First Name</label>
+                    <input id="form-firstname-input" type="text" placeholder="First Name" class="input-box" required>
+                </div>
+                <div class="form-row-input">
+                    <label>Last Name</label>
+                    <input id="form-lastname-input" type="text" placeholder="Last Name" class="input-box" required>
+                </div>
+            </div>
+            <div class="form-input full-width">
+                <label>Email</label>
+                <input id="form-email-input" type="email" placeholder="Email" class="input-box" required>
+            </div>
+            <div class="form-input full-width">
+                <label>Password</label>
+                <input id="form-password-input" type="password" placeholder="Password" class="input-box" required>
+            </div>
+            <div class="form-input full-width">
+                <label>Confirm Password</label>
+                <input id="form-confirm-password-input" type="password" placeholder="Confirm Password" class="input-box" required>
+            </div>
+            <div class="form-input full-width">
+                <input id="form-submit-btn" type="submit" value="Sign up" class="blue-btn">
+            </div>
+            <p style="margin-bottom: 12px;" class="light-grey-text central-text small-text">Do you have an account?</p>
+            <a href="login.html" style="display: block;" class="light-grey-text central-text small-text">Log in</a>
+        </form>
+    </div>
+</body>
+</html>

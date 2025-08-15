@@ -1,0 +1,68 @@
+:root {
+    --home-intro-section-height: 480px;
+    --feature-card-img-height: 160px;
+    --process-icon-font-size: 24px;
+    --process-vertical-line-margin: 2px;
+}
+
+/* Styling for home section */
+#home-intro-section {
+    display: block;
+    width: 100%;
+    height: var(--home-intro-section-height);
+    margin-bottom: 48px;
+    background-color: red;
+    background-image: url("../images/groupmeeting.png");
+}
+
+#home-intro-text {
+    position: relative;
+    top: calc(var(--home-intro-section-height) * 7/11);
+    padding: 0 32px;
+}
+
+/* Styling for features */
+.feature-list {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.feature-card {
+    width: 30%;
+}
+
+.feature-card-img {
+    width: 100%;
+    height: var(--feature-card-img-height);
+    margin-bottom: 8px;
+}
+
+/* Styling for process steps */
+.process-list {
+    padding: 0 16px;
+}
+
+.process-row {
+    display: flex;
+    flex-direction: row;
+}
+
+.process-icon-wrapper {
+    position: relative;
+    margin-right: 16px;
+}
+
+.process-icon {
+    font-size: var(--process-icon-font-size);
+}
+
+.vertical-line {
+    position: absolute;
+    top: calc(var(--process-icon-font-size) + var(--process-vertical-line-margin));
+    left: 50%;
+    transform: translateX(-50%);
+    height: calc(100% - var(--process-icon-font-size) + 24px - var(--process-vertical-line-margin));
+    width: 2px;
+    background-color: var(--main-grey);
+}

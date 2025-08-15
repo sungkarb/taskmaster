@@ -1,0 +1,7 @@
+.task-information-box {
+    display: inline-flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 480px;
+    padding: 24px 0;
+}

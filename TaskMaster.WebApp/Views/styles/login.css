@@ -1,0 +1,9 @@
+:root {
+    --login-form-width: 420px;
+}
+
+.login-form {
+    display: block;
+    width: var(--login-form-width);
+    margin: 0 auto;
+}

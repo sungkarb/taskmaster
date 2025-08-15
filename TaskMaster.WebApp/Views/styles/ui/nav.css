@@ -1,0 +1,99 @@
+:root {
+    --search-bar-height: 40px;
+}
+
+/* Nav section of the page */
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 22px;
+    border-bottom: 2px solid var(--main-grey);
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.nav-item > * {
+    margin-right: 24px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: black;
+}
+
+/*** Customise search bar ***/
+#search-bar {
+    position: relative;
+}
+
+#search-bar i {
+    position: absolute;
+    top: 50%;
+    left: 10px;
+    transform: translateY(-50%);
+    display: block;
+}
+
+#search-bar input{
+    height: var(--search-bar-height);
+    padding: 0 32px;
+    border: 2px solid var(--main-grey);
+    border-radius: 5px;
+    background-color: var(--main-grey);
+}
+
+/*** Cusomise user profile button ***/
+#user-profile-btn {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: var(--search-bar-height);
+    height: var(--search-bar-height);
+    color: black;
+    background-color: #fff;
+    border: 0;
+}
+
+#user-profile-btn:hover {
+    cursor: pointer;
+}
+
+#user-profile-btn img {
+    width: 100%;
+    height: 100%;
+    border-radius: calc(var(--search-bar-height) * 5/9);
+}
+
+#user-profile-btn i{
+    font-size: calc(var(--search-bar-height) * 3/4);
+}
+
+/*** Styling for navigation buttons ***/
+.nav-blue-btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    background-color: var(--main-blue);
+    color: white;
+    cursor: pointer;
+}
+
+.nav-grey-btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    background-color: var(--main-grey);
+    color: black;
+    cursor: pointer;
+}
